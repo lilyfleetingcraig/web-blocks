@@ -4,25 +4,24 @@
 
   <img width="400px" alt="Web Blocks logo" src="https://github.com/user-attachments/assets/aa1bcfce-5c2e-481a-a293-d461e45bf315" />
 
-  
-  [Badges from https://img.shields.io/ and https://shieldcn.dev/gen?url=lilyfleetingcraig/learning-from-scratch]: # 
-  
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/contributors/lilyfleetingcraig/web-blocks.svg?theme=emerald&amp;size=sm&amp;mode=dark"><img alt="Contributors" src="https://www.shieldcn.dev/github/contributors/lilyfleetingcraig/web-blocks.svg?theme=emerald&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/last-commit/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Last commit" src="https://www.shieldcn.dev/github/last-commit/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/commits/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Commits" src="https://www.shieldcn.dev/github/commits/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/open-issues/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Open issues" src="https://www.shieldcn.dev/github/open-issues/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/closed-issues/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="Closed issues" src="https://www.shieldcn.dev/github/closed-issues/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/open-prs/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Open PRs" src="https://www.shieldcn.dev/github/open-prs/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/merged-prs/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="Merged PRs" src="https://www.shieldcn.dev/github/merged-prs/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/ci/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="CI" src="https://www.shieldcn.dev/github/ci/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/license/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="License" src="https://www.shieldcn.dev/github/license/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
-  
-  [![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
-  [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
-  [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
-  [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
-  [![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[Badges from https://img.shields.io/ and https://shieldcn.dev/gen?url=lilyfleetingcraig/learning-from-scratch]: #
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/contributors/lilyfleetingcraig/web-blocks.svg?theme=emerald&amp;size=sm&amp;mode=dark"><img alt="Contributors" src="https://www.shieldcn.dev/github/contributors/lilyfleetingcraig/web-blocks.svg?theme=emerald&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/last-commit/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Last commit" src="https://www.shieldcn.dev/github/last-commit/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/commits/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Commits" src="https://www.shieldcn.dev/github/commits/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/open-issues/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Open issues" src="https://www.shieldcn.dev/github/open-issues/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/closed-issues/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="Closed issues" src="https://www.shieldcn.dev/github/closed-issues/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/open-prs/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Open PRs" src="https://www.shieldcn.dev/github/open-prs/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/merged-prs/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="Merged PRs" src="https://www.shieldcn.dev/github/merged-prs/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/ci/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="CI" src="https://www.shieldcn.dev/github/ci/lilyfleetingcraig/web-blocks.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/license/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=dark"><img alt="License" src="https://www.shieldcn.dev/github/license/lilyfleetingcraig/web-blocks.svg?variant=ghost&amp;size=sm&amp;mode=light"></picture>
+
+[![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
 
 </div>
 
@@ -41,11 +40,11 @@ Web Blocks can be accessed easily online [here](https://lilyfleetingcraig.github
 
 ---
 
-### 🚀 Installation 
+### 🚀 Installation
 
 > [!WARNING]
 > NPM is a prerequisite for installing and running WebBlocks.
-> 
+>
 > [![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff)](#)
 
 Installing Web Blocks is a very simple process!
@@ -61,7 +60,7 @@ Installing Web Blocks is a very simple process!
 `npm install`
 
 3. Done! 🎉
-   
+
 ---
 
 ### 🏃 Running Web Blocks
@@ -69,7 +68,7 @@ Installing Web Blocks is a very simple process!
 Running Web Blocks is as simple as:
 
 1. Run the code:
-   
+
 `npm run dev`
 
 2. Done! 🎉
@@ -78,7 +77,7 @@ Running Web Blocks is as simple as:
 
 ### 🧪 Test
 
-Tests can be ran with: 
+Tests can be ran with:
 `npm run test`.
 
 The code coverage can be viewed using the command:
@@ -112,6 +111,3 @@ Discovered issues can be corrected using:
 
 TypeScript typing can be checked using the command:
 `npm run typecheck`.
-
-
-
